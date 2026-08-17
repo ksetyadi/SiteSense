@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SiteSense</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main id="app">
+      <section id="empty-state" class="panel hidden" aria-live="polite">
+        <p class="empty-title">Nothing to check here</p>
+        <p class="empty-detail">SiteSense only monitors regular web pages (http/https).</p>
+      </section>
+
+      <section id="dashboard" class="panel hidden" aria-live="polite">
+        <header class="header">
+          <img id="favicon" class="favicon" alt="" width="16" height="16" hidden />
+          <div class="header-copy">
+            <p id="site-name" class="site-name">—</p>
+            <p id="overall-status" class="overall-status">—</p>
+          </div>
+        </header>
+
+        <div class="rows">
+          <div class="row">
+            <span class="row-icon" aria-hidden="true">↗</span>
+            <span class="row-label">Local Network</span>
+            <span id="local-status" class="row-status">—</span>
+            <span id="local-latency" class="row-metric mono">—</span>
+          </div>
+          <div class="row">
+            <span class="row-icon" aria-hidden="true">◎</span>
+            <span id="site-label" class="row-label">Target Site</span>
+            <span id="site-status" class="row-status">—</span>
+            <span id="site-metric" class="row-metric mono">—</span>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <p id="last-checked" class="last-checked mono">Last checked —</p>
+          <button id="recheck-btn" type="button">Check again</button>
+        </footer>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
