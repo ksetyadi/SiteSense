@@ -1,6 +1,6 @@
 # SiteSense Status Monitor
 
-Internal browser extension for AIDO engineers. Answers one question at a glance: **if this site looks broken, is it my connection or their server?**
+Browser extension that answers one question at a glance: **if this site looks broken, is it my connection or their server?**
 
 ## Install (Chrome / Edge)
 
