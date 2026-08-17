@@ -43,8 +43,6 @@ src/
 └── icons/             # Toolbar icons
 ```
 
-See [`sitesense-plan.md`](sitesense-plan.md) for the full build plan and architecture.
-
 ## Testing
 
 ```bash

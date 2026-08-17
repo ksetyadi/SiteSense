@@ -55,4 +55,5 @@ Desktop.ini
 *.temp
 .cache/
 
+plans/*
 sitesense-plan.md
